@@ -1,0 +1,3 @@
+# Virtual environments at repo root (Fishooz/.gitignore covers the app subtree)
+venv/
+.venv/
